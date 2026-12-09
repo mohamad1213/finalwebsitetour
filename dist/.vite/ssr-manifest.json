@@ -1,0 +1,200 @@
+{
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/invariant/browser.js?commonjs-es-import": [],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/prop-types/index.js?commonjs-es-import": [],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/prop-types/index.js?commonjs-module": [],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-dom/cjs/react-dom-client.production.js?commonjs-exports": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-dom/cjs/react-dom.production.js?commonjs-exports": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-dom/client.js?commonjs-es-import": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-dom/client.js?commonjs-module": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-dom/index.js?commonjs-es-import": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-dom/index.js?commonjs-module": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react-fast-compare/index.js?commonjs-es-import": [],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react/cjs/react-jsx-runtime.production.js?commonjs-exports": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react/cjs/react.production.js?commonjs-exports": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react/index.js?commonjs-es-import": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react/index.js?commonjs-module": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react/jsx-runtime.js?commonjs-es-import": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/react/jsx-runtime.js?commonjs-module": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/scheduler/cjs/scheduler.production.js?commonjs-exports": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/scheduler/index.js?commonjs-module": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000D:/gimmy-tour/gimmy-tour/frontend/node_modules/shallowequal/index.js?commonjs-es-import": [],
+  "\u0000commonjsHelpers.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "\u0000vite/modulepreload-polyfill.js": [],
+  "\u0000vite/preload-helper.js": [],
+  "index.html": [],
+  "node_modules/@remix-run/router/dist/router.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/invariant/browser.js": [],
+  "node_modules/prop-types/factoryWithThrowingShims.js": [],
+  "node_modules/prop-types/index.js": [],
+  "node_modules/prop-types/lib/ReactPropTypesSecret.js": [],
+  "node_modules/react-dom/cjs/react-dom-client.production.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react-dom/cjs/react-dom.production.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react-dom/client.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react-dom/index.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react-fast-compare/index.js": [],
+  "node_modules/react-router-dom/dist/index.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react-router/dist/index.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react/cjs/react-jsx-runtime.production.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react/cjs/react.production.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react/index.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/react/jsx-runtime.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/scheduler/cjs/scheduler.production.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/scheduler/index.js": [
+    "/assets/vendor-DFGPcFYc.js"
+  ],
+  "node_modules/shallowequal/index.js": [],
+  "node_modules/vite-react-ssg/dist/index.mjs": [],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.BhGKpaqQ.mjs": [],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.C1RTs5UA.mjs": [],
+  "node_modules/vite-react-ssg/dist/shared/vite-react-ssg.CoMLbIiW.mjs": [],
+  "node_modules/vite-react-ssg/node_modules/react-helmet-async/lib/index.module.js": [],
+  "src/App.jsx": [],
+  "src/SiteContext.jsx": [],
+  "src/api.js": [],
+  "src/components/Chatbot.jsx": [
+    "/assets/Chatbot-D0_KqCT4.js"
+  ],
+  "src/components/FacebookSection.jsx": [],
+  "src/components/Footer.jsx": [],
+  "src/components/GallerySection.jsx": [],
+  "src/components/InquiryForm.jsx": [
+    "/assets/InquiryForm-D7v-_jBI.js"
+  ],
+  "src/components/Navbar.jsx": [],
+  "src/components/PackageCard.jsx": [],
+  "src/components/Seo.jsx": [],
+  "src/components/TestimonialCard.jsx": [],
+  "src/components/WhatsAppFloat.jsx": [],
+  "src/components/manage/BlogPanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/GalleryPanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/GuidesPanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/InquiriesPanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/PackagesPanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/ReviewsFaqPanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/SitePanel.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/manage/translateHelper.js": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/components/ui.jsx": [],
+  "src/data/blogSeed.js": [],
+  "src/data/destinations.js": [],
+  "src/data/ssg-snapshot.json": [],
+  "src/data/ssgStore.js": [],
+  "src/hooks/useFetch.js": [],
+  "src/i18n.js": [],
+  "src/main.jsx": [],
+  "src/pages/About.jsx": [
+    "/assets/About-D_fPyPjj.js"
+  ],
+  "src/pages/Blog.jsx": [
+    "/assets/Blog-Ck6ffjXY.js"
+  ],
+  "src/pages/BlogDetail.jsx": [
+    "/assets/BlogDetail-E4otwBhH.js"
+  ],
+  "src/pages/Contact.jsx": [
+    "/assets/Contact-C1BkGKWM.js"
+  ],
+  "src/pages/DestinationDetail.jsx": [
+    "/assets/DestinationDetail-CNbEg05Y.js"
+  ],
+  "src/pages/Faq.jsx": [
+    "/assets/Faq-ByswPvTk.js"
+  ],
+  "src/pages/Gallery.jsx": [
+    "/assets/Gallery-C98L1lQe.js"
+  ],
+  "src/pages/Home.jsx": [],
+  "src/pages/Manage.jsx": [
+    "/assets/Manage-CXfJjRZW.js"
+  ],
+  "src/pages/NotFound.jsx": [
+    "/assets/NotFound-BB-n0ZAv.js"
+  ],
+  "src/pages/PackageDetail.jsx": [
+    "/assets/PackageDetail-CU050t8m.js"
+  ],
+  "src/pages/Packages.jsx": [
+    "/assets/Packages-DzYWV-Bt.js"
+  ],
+  "src/pages/Privacy.jsx": [
+    "/assets/Privacy-C9_NdjjP.js"
+  ],
+  "src/pages/Terms.jsx": [
+    "/assets/Terms-DWuLrOV-.js"
+  ],
+  "src/pages/Testimonials.jsx": [
+    "/assets/Testimonials-CDSHqk0W.js"
+  ],
+  "src/routes.jsx": [],
+  "src/styles.css": [],
+  "src/utils/seoSchema.js": []
+}

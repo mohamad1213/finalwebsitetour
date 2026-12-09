@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /kelola
+Disallow: /login
+Disallow: /api/
+
+# TODO: Ganti https://domainkamu.com dengan domain produksi asli Anda
+Sitemap: https://domainkamu.com/sitemap.xml

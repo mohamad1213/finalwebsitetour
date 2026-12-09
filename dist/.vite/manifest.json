@@ -1,0 +1,201 @@
+{
+  "_InquiryForm-D7v-_jBI.js": {
+    "file": "assets/InquiryForm-D7v-_jBI.js",
+    "name": "InquiryForm",
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "_vendor-DFGPcFYc.js": {
+    "file": "assets/vendor-DFGPcFYc.js",
+    "name": "vendor",
+    "isDynamicEntry": true
+  },
+  "index.html": {
+    "file": "assets/app-DR-mjTb2.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js"
+    ],
+    "dynamicImports": [
+      "_vendor-DFGPcFYc.js",
+      "_vendor-DFGPcFYc.js",
+      "src/components/Chatbot.jsx",
+      "src/pages/Packages.jsx",
+      "src/pages/PackageDetail.jsx",
+      "src/pages/DestinationDetail.jsx",
+      "src/pages/Blog.jsx",
+      "src/pages/BlogDetail.jsx",
+      "src/pages/About.jsx",
+      "src/pages/Gallery.jsx",
+      "src/pages/Testimonials.jsx",
+      "src/pages/Faq.jsx",
+      "src/pages/Terms.jsx",
+      "src/pages/Privacy.jsx",
+      "src/pages/Contact.jsx",
+      "src/pages/Manage.jsx",
+      "src/pages/NotFound.jsx"
+    ],
+    "css": [
+      "assets/app-BlpxU0Zn.css"
+    ]
+  },
+  "src/components/Chatbot.jsx": {
+    "file": "assets/Chatbot-D0_KqCT4.js",
+    "name": "Chatbot",
+    "src": "src/components/Chatbot.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/About.jsx": {
+    "file": "assets/About-D_fPyPjj.js",
+    "name": "About",
+    "src": "src/pages/About.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/Blog.jsx": {
+    "file": "assets/Blog-Ck6ffjXY.js",
+    "name": "Blog",
+    "src": "src/pages/Blog.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/BlogDetail.jsx": {
+    "file": "assets/BlogDetail-E4otwBhH.js",
+    "name": "BlogDetail",
+    "src": "src/pages/BlogDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html",
+      "src/pages/NotFound.jsx"
+    ]
+  },
+  "src/pages/Contact.jsx": {
+    "file": "assets/Contact-C1BkGKWM.js",
+    "name": "Contact",
+    "src": "src/pages/Contact.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "_InquiryForm-D7v-_jBI.js",
+      "index.html"
+    ]
+  },
+  "src/pages/DestinationDetail.jsx": {
+    "file": "assets/DestinationDetail-CNbEg05Y.js",
+    "name": "DestinationDetail",
+    "src": "src/pages/DestinationDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html",
+      "src/pages/NotFound.jsx"
+    ]
+  },
+  "src/pages/Faq.jsx": {
+    "file": "assets/Faq-ByswPvTk.js",
+    "name": "Faq",
+    "src": "src/pages/Faq.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/Gallery.jsx": {
+    "file": "assets/Gallery-C98L1lQe.js",
+    "name": "Gallery",
+    "src": "src/pages/Gallery.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/Manage.jsx": {
+    "file": "assets/Manage-CXfJjRZW.js",
+    "name": "Manage",
+    "src": "src/pages/Manage.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/NotFound.jsx": {
+    "file": "assets/NotFound-BB-n0ZAv.js",
+    "name": "NotFound",
+    "src": "src/pages/NotFound.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/PackageDetail.jsx": {
+    "file": "assets/PackageDetail-CU050t8m.js",
+    "name": "PackageDetail",
+    "src": "src/pages/PackageDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "_InquiryForm-D7v-_jBI.js",
+      "index.html",
+      "src/pages/NotFound.jsx"
+    ]
+  },
+  "src/pages/Packages.jsx": {
+    "file": "assets/Packages-DzYWV-Bt.js",
+    "name": "Packages",
+    "src": "src/pages/Packages.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/Privacy.jsx": {
+    "file": "assets/Privacy-C9_NdjjP.js",
+    "name": "Privacy",
+    "src": "src/pages/Privacy.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/Terms.jsx": {
+    "file": "assets/Terms-DWuLrOV-.js",
+    "name": "Terms",
+    "src": "src/pages/Terms.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  },
+  "src/pages/Testimonials.jsx": {
+    "file": "assets/Testimonials-CDSHqk0W.js",
+    "name": "Testimonials",
+    "src": "src/pages/Testimonials.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_vendor-DFGPcFYc.js",
+      "index.html"
+    ]
+  }
+}
