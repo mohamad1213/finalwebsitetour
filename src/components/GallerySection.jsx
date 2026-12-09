@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { mediaUrl } from '../api'
 import { useSite } from '../SiteContext'
 import { Img } from './ui'
 
@@ -131,7 +132,7 @@ export default function GallerySection({ photos = [], categories = [], bento = f
           )}
           <figure onClick={(e) => e.stopPropagation()}>
             <img
-              src={current.image}
+              src={mediaUrl(current.image)}
               alt={current.caption || current.category_name || t.gallery.title}
               width={1200}
               height={900}

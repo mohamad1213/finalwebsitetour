@@ -1,4 +1,5 @@
 import { Head } from 'vite-react-ssg'
+import { mediaUrl } from '../api'
 import { useSite } from '../SiteContext'
 import { absUrl } from '../utils/seoSchema'
 
@@ -69,7 +70,7 @@ export default function Seo({
 
       {/* Preload Hero / LCP Image bila disediakan */}
       {preloadImage && (
-        <link rel="preload" as="image" href={preloadImage} fetchPriority="high" />
+        <link rel="preload" as="image" href={mediaUrl(preloadImage)} fetchPriority="high" />
       )}
 
       {/* Structured Data (JSON-LD) */}

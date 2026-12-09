@@ -1,6 +1,14 @@
-// Base URL kosong = same-origin (proxy Vite saat dev, Nginx saat produksi).
-// Jika API di domain lain, set VITE_API_BASE di frontend/.env
-const BASE = import.meta.env.VITE_API_BASE || ''
+// Base URL API: kosong saat dev (proxy Vite), mengarah ke backend produksi saat build.
+// Override lewat VITE_API_BASE di frontend/.env.*
+export const API_BASE = (
+  import.meta.env.VITE_API_BASE || (import.meta.env.DEV ? '' : 'https://apiclip.hatami.id')
+).replace(/\/+$/, '')
+
+export function mediaUrl(src) {
+  if (!src) return ''
+  if (src.startsWith('/media/') && API_BASE) return `${API_BASE}${src}`
+  return src
+}
 
 export const MANAGE_TOKEN_KEY = 'rudi_borneo_manage_token'
 
@@ -17,7 +25,7 @@ async function request(path, options = {}) {
     ...(!isFormData && options.body ? { 'Content-Type': 'application/json' } : {}),
     ...(options.headers || {}),
   }
-  const res = await fetch(`${BASE}/api${path}`, {
+  const res = await fetch(`${API_BASE}/api${path}`, {
     ...options,
     headers,
   })

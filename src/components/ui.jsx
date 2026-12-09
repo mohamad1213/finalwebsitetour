@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { mediaUrl } from '../api'
 
 export function Loader({ full, label = 'Memuat…' }) {
   return (
@@ -32,7 +33,7 @@ export function Img({
     setFailed(false)
   }, [src])
 
-  const resolved = !src || failed ? '/image-placeholder.svg' : src
+  const resolved = !src || failed ? '/image-placeholder.svg' : mediaUrl(src)
 
   return (
     <img

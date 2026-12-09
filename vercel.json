@@ -4,8 +4,8 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.domainkamu.com" }],
-      "destination": "https://domainkamu.com/$1",
+      "has": [{ "type": "host", "value": "www.apiclip.hatami.id" }],
+      "destination": "https://apiclip.hatami.id/$1",
       "permanent": true
     }
   ],
