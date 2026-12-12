@@ -1,6 +1,6 @@
 {
-  "_InquiryForm-BMyMx8Py.js": {
-    "file": "assets/InquiryForm-BMyMx8Py.js",
+  "_InquiryForm-BrZymj3O.js": {
+    "file": "assets/InquiryForm-BrZymj3O.js",
     "name": "InquiryForm",
     "imports": [
       "_vendor-DFGPcFYc.js",
@@ -13,7 +13,7 @@
     "isDynamicEntry": true
   },
   "index.html": {
-    "file": "assets/app-BW2UbxO_.js",
+    "file": "assets/app-d6S8CYze.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
@@ -40,11 +40,11 @@
       "src/pages/NotFound.jsx"
     ],
     "css": [
-      "assets/app-BlpxU0Zn.css"
+      "assets/app-xJYwp6Zz.css"
     ]
   },
   "src/components/Chatbot.jsx": {
-    "file": "assets/Chatbot-HTLNFgN-.js",
+    "file": "assets/Chatbot-C57Ws0Da.js",
     "name": "Chatbot",
     "src": "src/components/Chatbot.jsx",
     "isDynamicEntry": true,
@@ -54,7 +54,7 @@
     ]
   },
   "src/pages/About.jsx": {
-    "file": "assets/About-ByL_8cRo.js",
+    "file": "assets/About-PsHY_LHO.js",
     "name": "About",
     "src": "src/pages/About.jsx",
     "isDynamicEntry": true,
@@ -64,7 +64,7 @@
     ]
   },
   "src/pages/Blog.jsx": {
-    "file": "assets/Blog-BJ8Ganew.js",
+    "file": "assets/Blog-Y5_fl8mM.js",
     "name": "Blog",
     "src": "src/pages/Blog.jsx",
     "isDynamicEntry": true,
@@ -74,7 +74,7 @@
     ]
   },
   "src/pages/BlogDetail.jsx": {
-    "file": "assets/BlogDetail-DfkKuvLV.js",
+    "file": "assets/BlogDetail-CK3ZaLtl.js",
     "name": "BlogDetail",
     "src": "src/pages/BlogDetail.jsx",
     "isDynamicEntry": true,
@@ -85,18 +85,18 @@
     ]
   },
   "src/pages/Contact.jsx": {
-    "file": "assets/Contact-D_7rEAjt.js",
+    "file": "assets/Contact-BJrFnC6C.js",
     "name": "Contact",
     "src": "src/pages/Contact.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-DFGPcFYc.js",
-      "_InquiryForm-BMyMx8Py.js",
+      "_InquiryForm-BrZymj3O.js",
       "index.html"
     ]
   },
   "src/pages/DestinationDetail.jsx": {
-    "file": "assets/DestinationDetail-CYVU9Zjq.js",
+    "file": "assets/DestinationDetail-Id99RdGU.js",
     "name": "DestinationDetail",
     "src": "src/pages/DestinationDetail.jsx",
     "isDynamicEntry": true,
@@ -107,7 +107,7 @@
     ]
   },
   "src/pages/Faq.jsx": {
-    "file": "assets/Faq-OdIAKMOt.js",
+    "file": "assets/Faq-BQ6d09G-.js",
     "name": "Faq",
     "src": "src/pages/Faq.jsx",
     "isDynamicEntry": true,
@@ -117,7 +117,7 @@
     ]
   },
   "src/pages/Gallery.jsx": {
-    "file": "assets/Gallery-CXgUnDpG.js",
+    "file": "assets/Gallery-CaHRFqjz.js",
     "name": "Gallery",
     "src": "src/pages/Gallery.jsx",
     "isDynamicEntry": true,
@@ -127,7 +127,7 @@
     ]
   },
   "src/pages/Manage.jsx": {
-    "file": "assets/Manage-CGuS2ao8.js",
+    "file": "assets/Manage-Mem5B-VT.js",
     "name": "Manage",
     "src": "src/pages/Manage.jsx",
     "isDynamicEntry": true,
@@ -137,7 +137,7 @@
     ]
   },
   "src/pages/NotFound.jsx": {
-    "file": "assets/NotFound-DbFAEtaX.js",
+    "file": "assets/NotFound-BLHSkodt.js",
     "name": "NotFound",
     "src": "src/pages/NotFound.jsx",
     "isDynamicEntry": true,
@@ -147,19 +147,19 @@
     ]
   },
   "src/pages/PackageDetail.jsx": {
-    "file": "assets/PackageDetail-CTProFPs.js",
+    "file": "assets/PackageDetail-BqUqfp-j.js",
     "name": "PackageDetail",
     "src": "src/pages/PackageDetail.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_vendor-DFGPcFYc.js",
-      "_InquiryForm-BMyMx8Py.js",
+      "_InquiryForm-BrZymj3O.js",
       "index.html",
       "src/pages/NotFound.jsx"
     ]
   },
   "src/pages/Packages.jsx": {
-    "file": "assets/Packages-8-5uZYtI.js",
+    "file": "assets/Packages-L4Vs-WgQ.js",
     "name": "Packages",
     "src": "src/pages/Packages.jsx",
     "isDynamicEntry": true,
@@ -169,7 +169,7 @@
     ]
   },
   "src/pages/Privacy.jsx": {
-    "file": "assets/Privacy-BMAMzxT5.js",
+    "file": "assets/Privacy-CdwVeTfU.js",
     "name": "Privacy",
     "src": "src/pages/Privacy.jsx",
     "isDynamicEntry": true,
@@ -179,7 +179,7 @@
     ]
   },
   "src/pages/Terms.jsx": {
-    "file": "assets/Terms-BTBcYY5z.js",
+    "file": "assets/Terms-V6ZsiB9Q.js",
     "name": "Terms",
     "src": "src/pages/Terms.jsx",
     "isDynamicEntry": true,
@@ -189,7 +189,7 @@
     ]
   },
   "src/pages/Testimonials.jsx": {
-    "file": "assets/Testimonials-BEdYXqS5.js",
+    "file": "assets/Testimonials-Dgpn5Ojj.js",
     "name": "Testimonials",
     "src": "src/pages/Testimonials.jsx",
     "isDynamicEntry": true,

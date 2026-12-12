@@ -34,7 +34,6 @@ export default function Footer() {
           <Link to="/faq">FAQ</Link>
           <Link to="/syarat-ketentuan">{t.faq.termsTitle}</Link>
           <Link to="/kebijakan-privasi">{isEn ? 'Privacy Policy' : 'Kebijakan Privasi'}</Link>
-          <Link to="/kelola">{t.footer.manage}</Link>
         </nav>
         <div>
           <p className="footer-title">{t.footer.contactUs}</p>
@@ -45,8 +44,11 @@ export default function Footer() {
           ))}
         </div>
       </div>
-      <div className="container footer-bottom">
-        © {new Date().getFullYear()} {site.brand_name}. {t.footer.rights}
+      <div className="container footer-bottom footer-bottom-row">
+        <span>© {new Date().getFullYear()} {site.brand_name}. {t.footer.rights}</span>
+        <Link to="/kelola" className="admin-login-btn">
+          🔒 {isEn ? 'Admin Login' : 'Login Admin'}
+        </Link>
       </div>
     </footer>
   )

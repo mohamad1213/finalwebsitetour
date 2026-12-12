@@ -1,8 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Saat development, request /api, /media, /admin diteruskan ke Django (port 8000)
-// sehingga frontend memakai URL relatif yang sama seperti di produksi.
 const backend = 'https://backend.ruditourguide.com'
 
 export default defineConfig({
@@ -28,8 +26,7 @@ export default defineConfig({
     formatting: 'none',
     dirStyle: 'flat',
     includedRoutes(paths) {
-      // Jangan prerender halaman admin/login privat ke HTML statis publik (tetap tersedia via SPA fallback + noindex)
-      return paths.filter((p) => !p.startsWith('/kelola') && !p.startsWith('/login'))
+      return paths
     },
   },
   build: {

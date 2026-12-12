@@ -10,6 +10,10 @@ import SitePanel from '../components/manage/SitePanel'
 import Seo from '../components/Seo'
 import { useSite } from '../SiteContext'
 
+// Logout otomatis bila tidak ada aktivitas selama durasi ini (ubah sesuai kebutuhan)
+const IDLE_MINUTES = 15
+const IDLE_MS = IDLE_MINUTES * 60 * 1000
+
 export default function Manage() {
   const { site, lang, refreshSite } = useSite()
   const isEn = lang === 'en'
@@ -61,6 +65,40 @@ export default function Manage() {
     setToken('')
     setOverview(null)
   }
+
+  // Logout otomatis saat tidak aktif (mouse, keyboard, sentuhan, scroll).
+  // Tetap bekerja setelah laptop sleep / tab di background karena memakai selisih waktu nyata.
+  useEffect(() => {
+    if (!token) return undefined
+    let last = Date.now()
+    const expire = () => {
+      logout()
+      setLoginErr(
+        isEn
+          ? `You were signed out after ${IDLE_MINUTES} minutes of inactivity. Please sign in again.`
+          : `Anda otomatis keluar karena tidak aktif selama ${IDLE_MINUTES} menit. Silakan masuk lagi.`,
+      )
+    }
+    const check = () => {
+      if (Date.now() - last > IDLE_MS) expire()
+    }
+    const bump = () => {
+      if (Date.now() - last > IDLE_MS) {
+        expire()
+        return
+      }
+      last = Date.now()
+    }
+    const events = ['mousemove', 'mousedown', 'keydown', 'touchstart', 'scroll']
+    events.forEach((ev) => window.addEventListener(ev, bump, { passive: true }))
+    document.addEventListener('visibilitychange', check)
+    const timer = setInterval(check, 15000)
+    return () => {
+      events.forEach((ev) => window.removeEventListener(ev, bump))
+      document.removeEventListener('visibilitychange', check)
+      clearInterval(timer)
+    }
+  }, [token, isEn])
 
   if (!token || !overview) {
     return (
