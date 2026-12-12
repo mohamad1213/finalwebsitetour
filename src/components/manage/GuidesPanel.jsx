@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { manageApi } from '../../api'
+import { manageApi, mediaUrl } from '../../api'
 import { autoTranslateFields } from './translateHelper'
 
 const EMPTY = {
@@ -153,7 +153,7 @@ export default function GuidesPanel({ lang, onChanged }) {
           <tbody>
             {items.map((g) => (
               <tr key={g.id}>
-                <td>{g.photo ? <img src={g.photo} alt="" className="crud-thumb" /> : '-'}</td>
+                <td>{g.photo ? <img src={mediaUrl(g.photo)} alt="" className="crud-thumb" /> : '-'}</td>
                 <td><strong>{g.name}</strong></td>
                 <td>{isEn && g.role_en ? g.role_en : g.role}</td>
                 <td>{g.languages}</td>

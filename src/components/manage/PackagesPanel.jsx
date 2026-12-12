@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { manageApi, rupiah } from '../../api'
+import { manageApi, mediaUrl, rupiah } from '../../api'
 import { autoTranslateFields } from './translateHelper'
 
 const EMPTY_PKG = {
@@ -265,7 +265,7 @@ export default function PackagesPanel({ lang, onChanged }) {
             <label>
               {isEn ? 'Cover Photo' : 'Foto Sampul'}
               {editing.cover_image && typeof editing.cover_image === 'string' && (
-                <img src={editing.cover_image} alt="" className="crud-thumb-lg" />
+                <img src={mediaUrl(editing.cover_image)} alt="" className="crud-thumb-lg" />
               )}
               <input type="file" accept="image/*" onChange={(e) => setCoverFile(e.target.files?.[0] || null)} />
             </label>
@@ -326,7 +326,7 @@ export default function PackagesPanel({ lang, onChanged }) {
           <tbody>
             {items.map((p) => (
               <tr key={p.id}>
-                <td>{p.cover_image ? <img src={p.cover_image} alt="" className="crud-thumb" /> : '-'}</td>
+                <td>{p.cover_image ? <img src={mediaUrl(p.cover_image)} alt="" className="crud-thumb" /> : '-'}</td>
                 <td>
                   <strong>{isEn && p.name_en ? p.name_en : p.name}</strong>
                   <div className="small">{isEn && p.destination_en ? p.destination_en : p.destination} · {p.duration_days}D/{p.duration_nights}N</div>

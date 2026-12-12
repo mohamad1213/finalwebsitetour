@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { manageApi } from '../../api'
+import { manageApi, mediaUrl } from '../../api'
 import { DESTINATIONS } from '../../data/destinations'
 import { autoTranslateFields } from './translateHelper'
 
@@ -218,7 +218,7 @@ export default function BlogPanel({ lang, onChanged }) {
             <label>
               {isEn ? 'Cover Image' : 'Foto Sampul'}
               {editing.cover_image && typeof editing.cover_image === 'string' && (
-                <img src={editing.cover_image} alt="" className="crud-thumb-lg" />
+                <img src={mediaUrl(editing.cover_image)} alt="" className="crud-thumb-lg" />
               )}
               <input type="file" accept="image/*" onChange={(e) => setCoverFile(e.target.files?.[0] || null)} />
             </label>
@@ -251,7 +251,7 @@ export default function BlogPanel({ lang, onChanged }) {
           <tbody>
             {posts.map((post) => (
               <tr key={post.id}>
-                <td>{post.cover_image ? <img src={post.cover_image} alt="" className="crud-thumb" /> : '-'}</td>
+                <td>{post.cover_image ? <img src={mediaUrl(post.cover_image)} alt="" className="crud-thumb" /> : '-'}</td>
                 <td>
                   <strong>{isEn && post.title_en ? post.title_en : post.title}</strong>
                   <div className="small">/blog/{post.slug}</div>

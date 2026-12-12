@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { manageApi } from '../../api'
+import { manageApi, mediaUrl } from '../../api'
 import { autoTranslateFields } from './translateHelper'
 
 export default function GalleryPanel({ lang, onChanged }) {
@@ -161,7 +161,7 @@ export default function GalleryPanel({ lang, onChanged }) {
       <div className="crud-photo-grid">
         {photos.map((ph) => (
           <div key={ph.id} className="card crud-photo-card">
-            <img src={ph.image} alt={ph.caption || ph.category_name} />
+            <img src={mediaUrl(ph.image)} alt={ph.caption || ph.category_name} />
             <div className="crud-photo-meta">
               <span className="small">{ph.category_name}</span>
               <p>{(isEn && ph.caption_en ? ph.caption_en : ph.caption) || '-'}</p>
