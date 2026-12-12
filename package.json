@@ -5,8 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/generate-seo.mjs && vite-react-ssg build",
+    "build": "node scripts/generate-seo.mjs && node node_modules/vite-react-ssg/bin/vite-react-ssg.js build",
     "build:spa": "vite build",
+    "build:ssg": "node node_modules/vite-react-ssg/bin/vite-react-ssg.js build",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -6,4 +6,4 @@ Disallow: /login
 Disallow: /api/
 
 # TODO: Ganti https://domainkamu.com dengan domain produksi asli Anda
-Sitemap: https://domainkamu.com/sitemap.xml
+Sitemap: https://ruditourguide.com/sitemap.xml

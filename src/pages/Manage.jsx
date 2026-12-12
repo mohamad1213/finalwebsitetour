@@ -115,9 +115,6 @@ export default function Manage() {
           </p>
         </div>
         <div className="crud-actions">
-          <a className="btn btn-outline btn-sm" href="/admin/" target="_blank" rel="noopener noreferrer">
-            Django Admin ↗
-          </a>
           <button type="button" className="btn btn-outline btn-sm" onClick={logout}>
             {isEn ? 'Sign Out' : 'Keluar'}
           </button>

@@ -9,7 +9,6 @@ const rootDir = path.resolve(__dirname, '..')
 const snapshotPath = path.join(rootDir, 'src', 'data', 'ssg-snapshot.json')
 const sitemapPath = path.join(rootDir, 'public', 'sitemap.xml')
 
-// TODO: Set VITE_SITE_URL di environment build atau ganti fallback domainkamu.com
 const SITE_URL = (process.env.VITE_SITE_URL || 'https://domainkamu.com').replace(/\/+$/, '')
 const TODAY = new Date().toISOString().slice(0, 10)
 

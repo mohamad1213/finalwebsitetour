@@ -1,13 +1,13 @@
-// Base URL API: kosong saat dev (proxy Vite), mengarah ke backend produksi saat build.
-// Override lewat VITE_API_BASE di frontend/.env.*
-export const API_BASE = (
-  import.meta.env.VITE_API_BASE || (import.meta.env.DEV ? '' : 'https://apiclip.hatami.id')
-).replace(/\/+$/, '')
-
+// Base URL API: kosong = same-origin (proxy Vite saat dev -> http://127.0.0.1:8000).
+// Override lewat VITE_API_BASE di frontend/.env.* bila backend di domain terpisah.
+// export const API_BASE = (import.meta.env.VITE_API_BASE || '').replace(/\/+$/, '')
+export const API_BASE = "https://backend.ruditourguide.com"
 export function mediaUrl(src) {
   if (!src) return ''
-  if (src.startsWith('/media/') && API_BASE) return `${API_BASE}${src}`
-  return src
+  // Normalisasi URL lokal absolut menjadi path relatif agar proxy Vite & akses mobile tetap bekerja
+  const normalized = src.replace(/^https?:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?(?=\/media\/)/i, '')
+  if (normalized.startsWith('/media/') && API_BASE) return `${API_BASE}${normalized}`
+  return normalized
 }
 
 export const MANAGE_TOKEN_KEY = 'rudi_borneo_manage_token'

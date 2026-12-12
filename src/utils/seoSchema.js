@@ -1,7 +1,7 @@
 import { API_BASE } from '../api'
 
 // TODO: Ganti fallback URL dengan domain produksi asli atau set VITE_SITE_URL di environment.
-export const SITE_URL = (import.meta.env?.VITE_SITE_URL || 'https://domainkamu.com').replace(/\/+$/, '')
+export const SITE_URL = (import.meta.env?.VITE_SITE_URL || 'https://ruditourguide.com').replace(/\/+$/, '')
 
 export function absUrl(pathOrUrl = '/') {
   if (!pathOrUrl) return `${SITE_URL}/`

@@ -3,16 +3,24 @@ import react from '@vitejs/plugin-react'
 
 // Saat development, request /api, /media, /admin diteruskan ke Django (port 8000)
 // sehingga frontend memakai URL relatif yang sama seperti di produksi.
-const backend = 'http://127.0.0.1:8000'
+const backend = 'https://backend.ruditourguide.com'
 
 export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': backend,
-      '/media': backend,
-      '/admin': backend,
-      '/static': backend,
+      '/api': { target: backend, changeOrigin: true },
+      '/media': { target: backend, changeOrigin: true },
+      '/admin': { target: backend, changeOrigin: true },
+      '/static': { target: backend, changeOrigin: true },
+    },
+  },
+  preview: {
+    proxy: {
+      '/api': { target: backend, changeOrigin: true },
+      '/media': { target: backend, changeOrigin: true },
+      '/admin': { target: backend, changeOrigin: true },
+      '/static': { target: backend, changeOrigin: true },
     },
   },
   ssgOptions: {
