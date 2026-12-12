@@ -646,4 +646,8 @@ input[type='search'] { width: 100%; padding: 0.68rem 1.05rem; border: 1px solid 
 .footer .admin-login-btn { display: inline-block; padding: 0.4rem 0.9rem; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 999px; font-size: 0.82rem; color: rgba(255, 255, 255, 0.9); text-decoration: none; }
 .footer .admin-login-btn:hover { background: rgba(255, 255, 255, 0.14); color: #fff; text-decoration: none; }
 
+.brand-logo { height: 100px; width: auto; flex-shrink: 0; object-fit: contain; }
+@media (max-width: 768px) {
+  .brand-logo { height: 44px; }
+}
 html { scrollbar-width: thin; scrollbar-color: #1f5c46 transparent; }

@@ -106,13 +106,13 @@
   "src/SiteContext.jsx": [],
   "src/api.js": [],
   "src/components/Chatbot.jsx": [
-    "/assets/Chatbot-DSeQkVDy.js"
+    "/assets/Chatbot-BUdGa6er.js"
   ],
   "src/components/FacebookSection.jsx": [],
   "src/components/Footer.jsx": [],
   "src/components/GallerySection.jsx": [],
   "src/components/InquiryForm.jsx": [
-    "/assets/InquiryForm-BoDuOq7j.js"
+    "/assets/InquiryForm-C0aDEMM8.js"
   ],
   "src/components/Navbar.jsx": [],
   "src/components/PackageCard.jsx": [],
@@ -120,28 +120,28 @@
   "src/components/TestimonialCard.jsx": [],
   "src/components/WhatsAppFloat.jsx": [],
   "src/components/manage/BlogPanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/GalleryPanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/GuidesPanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/InquiriesPanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/PackagesPanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/ReviewsFaqPanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/SitePanel.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/manage/translateHelper.js": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/components/ui.jsx": [],
   "src/data/blogSeed.js": [],
@@ -152,47 +152,47 @@
   "src/i18n.js": [],
   "src/main.jsx": [],
   "src/pages/About.jsx": [
-    "/assets/About-DtZNWk2c.js"
+    "/assets/About-PkfrChfH.js"
   ],
   "src/pages/Blog.jsx": [
-    "/assets/Blog-B7sK0iLm.js"
+    "/assets/Blog-B0MAFErq.js"
   ],
   "src/pages/BlogDetail.jsx": [
-    "/assets/BlogDetail-DxvQzCna.js"
+    "/assets/BlogDetail-DxQUY-gt.js"
   ],
   "src/pages/Contact.jsx": [
-    "/assets/Contact-BbOw0Cj6.js"
+    "/assets/Contact-Dm2F1cGe.js"
   ],
   "src/pages/DestinationDetail.jsx": [
-    "/assets/DestinationDetail-CmDcOhL7.js"
+    "/assets/DestinationDetail-Cx9T8EEj.js"
   ],
   "src/pages/Faq.jsx": [
-    "/assets/Faq-Ctiymq76.js"
+    "/assets/Faq-Bm4ZdsYN.js"
   ],
   "src/pages/Gallery.jsx": [
-    "/assets/Gallery-CQaEneCH.js"
+    "/assets/Gallery-DRkjSrnX.js"
   ],
   "src/pages/Home.jsx": [],
   "src/pages/Manage.jsx": [
-    "/assets/Manage-C13-qmLs.js"
+    "/assets/Manage-Dz8yHMKY.js"
   ],
   "src/pages/NotFound.jsx": [
-    "/assets/NotFound-1Ol4p082.js"
+    "/assets/NotFound-w53fir5J.js"
   ],
   "src/pages/PackageDetail.jsx": [
-    "/assets/PackageDetail-C1Js8XDv.js"
+    "/assets/PackageDetail-ByewXrf-.js"
   ],
   "src/pages/Packages.jsx": [
-    "/assets/Packages-DYy8wdUE.js"
+    "/assets/Packages-CffIeGcW.js"
   ],
   "src/pages/Privacy.jsx": [
-    "/assets/Privacy-C40Ly47l.js"
+    "/assets/Privacy-gYaDfPZ2.js"
   ],
   "src/pages/Terms.jsx": [
-    "/assets/Terms-D56wvEED.js"
+    "/assets/Terms-DIoLflEp.js"
   ],
   "src/pages/Testimonials.jsx": [
-    "/assets/Testimonials-BuPZj7eH.js"
+    "/assets/Testimonials-CacTMDDp.js"
   ],
   "src/routes.jsx": [],
   "src/styles.css": [],

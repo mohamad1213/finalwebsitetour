@@ -26,7 +26,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container navbar-inner">
         <Link to="/" className="brand" aria-label={`${site.brand_name} - ${t.nav.home}`}>
-          <span className="brand-mark" aria-hidden="true">◆</span>
+          <span className="brand-mark" aria-hidden="true"><img src="/icon.png" alt="" className="brand-logo" width="100" height="100" /></span>
           <span>{site.brand_name}</span>
         </Link>
 
