@@ -28,10 +28,6 @@ export default function PackageCard({ pkg }) {
           </ul>
         )}
         <div className="card-foot">
-          {/* <p className="price">
-            <small>{t.packages.priceFrom}</small>
-            <strong>{rupiah(pkg.price_from)}</strong>
-          </p> */}
           <div className="card-actions">
             <Link className="btn btn-outline btn-sm" to={`/paket/${pkg.slug}`}>{t.packages.detail}</Link>
             <a
