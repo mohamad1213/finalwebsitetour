@@ -128,6 +128,10 @@ export default function GuidesPanel({ lang, onChanged }) {
             <label>Specialties (EN, comma)<input value={editing.specialties_en} onChange={(e) => setEditing({ ...editing, specialties_en: e.target.value })} /></label>
           </div>
           <div className="form-row">
+            <label>{isEn ? 'Certifications (ID, 1 per line)' : 'Sertifikasi (ID, 1 per baris)'}<textarea rows="3" placeholder={'Pemandu Wisata Berlisensi HPI\nFirst Aid & CPR'} value={editing.certifications} onChange={(e) => setEditing({ ...editing, certifications: e.target.value })} /></label>
+            <label>{isEn ? 'Certifications (EN, 1 per line)' : 'Sertifikasi (EN, 1 per baris)'}<textarea rows="3" value={editing.certifications_en} onChange={(e) => setEditing({ ...editing, certifications_en: e.target.value })} /></label>
+          </div>
+          <div className="form-row">
             <label>{isEn ? 'License Number' : 'No. Lisensi'}<input value={editing.license_number} onChange={(e) => setEditing({ ...editing, license_number: e.target.value })} /></label>
             <label>{isEn ? 'License Issuer' : 'Penerbit Lisensi'}<input value={editing.license_issuer} onChange={(e) => setEditing({ ...editing, license_issuer: e.target.value })} /></label>
             <label>{isEn ? 'Guide Photo' : 'Foto Guide'}<input type="file" accept="image/*" onChange={(e) => setPhotoFile(e.target.files?.[0] || null)} /></label>

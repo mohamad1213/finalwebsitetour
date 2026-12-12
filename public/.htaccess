@@ -1,13 +1,30 @@
+# Taruh di root folder frontend (public_html) - sejajar dengan index.html
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteBase /
 
+# File/folder yang memang ada -> tampilkan apa adanya
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
+# File aset yang tidak ada -> 404 asli (jangan dialihkan ke index.html)
+RewriteRule ^assets/ - [R=404,L]
+RewriteRule \.(js|css|map|png|jpg|jpeg|webp|svg|ico|woff2?|json)$ - [R=404,L]
+
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(.+?)/?$ $1.html [L]
 
+# Sisanya -> SPA
 RewriteRule ^ /index.html [L]
+</IfModule>
+
+# Cache: HTML selalu cek versi terbaru, aset ber-hash boleh disimpan lama
+<IfModule mod_headers.c>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache, must-revalidate"
+</FilesMatch>
+<If "%{REQUEST_URI} =~ m#^/assets/#">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</If>
 </IfModule>
