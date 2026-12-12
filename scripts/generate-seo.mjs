@@ -9,7 +9,7 @@ const rootDir = path.resolve(__dirname, '..')
 const snapshotPath = path.join(rootDir, 'src', 'data', 'ssg-snapshot.json')
 const sitemapPath = path.join(rootDir, 'public', 'sitemap.xml')
 
-const SITE_URL = (process.env.VITE_SITE_URL || 'https://domainkamu.com').replace(/\/+$/, '')
+const SITE_URL = (process.env.VITE_SITE_URL || 'https://ruditourguide.com').replace(/\/+$/, '')
 const TODAY = new Date().toISOString().slice(0, 10)
 
 const snapshot = JSON.parse(fs.readFileSync(snapshotPath, 'utf-8'))
