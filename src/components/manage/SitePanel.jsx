@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { manageApi } from '../../api'
+import { manageApi, mediaUrl } from '../../api'
 import { autoTranslateFields } from './translateHelper'
 
 const SITE_TRANSLATE_SPECS = [
@@ -15,6 +15,7 @@ const SITE_TRANSLATE_SPECS = [
 export default function SitePanel({ lang, onSaved }) {
   const [form, setForm] = useState(null)
   const [heroFile, setHeroFile] = useState(null)
+  const [ogFile, setOgFile] = useState(null)
   const [saving, setSaving] = useState(false)
   const [translating, setTranslating] = useState(false)
   const [msg, setMsg] = useState('')
@@ -62,9 +63,11 @@ export default function SitePanel({ lang, onSaved }) {
       ]
       keys.forEach((k) => fd.append(k, form[k] ?? ''))
       if (heroFile) fd.append('hero_image', heroFile)
+      if (ogFile) fd.append('og_image', ogFile)
       const updated = await manageApi.updateSite(fd)
       setForm(updated)
       setHeroFile(null)
+      setOgFile(null)
       setMsg(isEn ? 'Settings saved & synced!' : 'Pengaturan berhasil disimpan & disinkronkan!')
       onSaved?.()
     } catch (error) {
@@ -114,7 +117,7 @@ export default function SitePanel({ lang, onSaved }) {
 
       <label>
         {isEn ? 'Hero Background Photo' : 'Foto Background Hero'}
-        {form.hero_image && <img src={form.hero_image} alt="Hero preview" className="crud-thumb-lg" />}
+        {form.hero_image && <img src={mediaUrl(form.hero_image)} alt="Hero preview" className="crud-thumb-lg" />}
         <input type="file" accept="image/*" onChange={(e) => setHeroFile(e.target.files?.[0] || null)} />
       </label>
 
@@ -142,6 +145,37 @@ export default function SitePanel({ lang, onSaved }) {
         <label>{isEn ? 'Operating Area (ID)' : 'Wilayah Operasi (ID)'}<input value={form.address || ''} onChange={set('address')} /></label>
         <label>{isEn ? 'Operating Area (EN)' : 'Wilayah Operasi (EN)'}<input value={form.address_en || ''} onChange={set('address_en')} /></label>
       </div>
+
+      <hr />
+      <h3 className="h3">{isEn ? 'Browser Tab Title & Link Preview (SEO)' : 'Judul Tab Browser & Preview Link (SEO)'}</h3>
+
+      <div className="form-row">
+        <label>
+          {isEn ? 'Page Title / Meta Title (ID)' : 'Judul Halaman / Meta Title (ID)'}
+          <input maxLength={60} placeholder="Rudi Tour Guide Borneo - Paket Wisata Kalimantan" value={form.meta_title || ''} onChange={set('meta_title')} />
+        </label>
+        <label>
+          {isEn ? 'Page Title / Meta Title (EN)' : 'Judul Halaman / Meta Title (EN)'}
+          <input maxLength={60} placeholder="Rudi Tour Guide Borneo - Kalimantan Tours" value={form.meta_title_en || ''} onChange={set('meta_title_en')} />
+        </label>
+      </div>
+
+      <div className="form-row">
+        <label>
+          {isEn ? 'Meta Description (ID)' : 'Deskripsi Singkat / Meta Description (ID)'}
+          <textarea rows="2" maxLength={155} value={form.meta_description || ''} onChange={set('meta_description')} />
+        </label>
+        <label>
+          {isEn ? 'Meta Description (EN)' : 'Deskripsi Singkat / Meta Description (EN)'}
+          <textarea rows="2" maxLength={155} value={form.meta_description_en || ''} onChange={set('meta_description_en')} />
+        </label>
+      </div>
+
+      <label>
+        {isEn ? 'Link Preview Image (WhatsApp / Facebook)' : 'Gambar Preview Link (WhatsApp / Facebook)'}
+        {form.og_image && <img src={mediaUrl(form.og_image)} alt="Preview" className="crud-thumb-lg" />}
+        <input type="file" accept="image/*" onChange={(e) => setOgFile(e.target.files?.[0] || null)} />
+      </label>
 
       <hr />
       <h3 className="h3">{isEn ? 'Statistics & Terms' : 'Statistik & Syarat Ketentuan'}</h3>
