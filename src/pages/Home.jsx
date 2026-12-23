@@ -119,13 +119,15 @@ export default function Home() {
             ))}
           </div>
           <nav className="dest-strip" aria-label={isEn ? 'Popular Borneo destinations' : 'Destinasi populer Borneo'}>
-            <span className="small">{isEn ? 'Destinations:' : 'Destinasi populer:'}</span>
+            <span className="small">
+              {isEn ? 'Featured destination:' : 'Destinasi unggulan:'}
+            </span>
             <ul className="chips">
-              {DESTINATIONS.map((d) => (
-                <li key={d.slug}>
-                  <Link to={`/destinasi/${d.slug}`}>{isEn ? d.name_en : d.name}</Link>
-                </li>
-              ))}
+              <li>
+                <Link to="/destinasi/tanjung-puting">
+                  Tanjung Puting & Sungai Sekonyer
+                </Link>
+              </li>
             </ul>
           </nav>
         </div>

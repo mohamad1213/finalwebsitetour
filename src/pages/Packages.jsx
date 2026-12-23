@@ -97,16 +97,6 @@ export default function Packages() {
       )}
       {list.length > 0 && <div className="grid grid-3">{list.map((p) => <PackageCard key={p.id} pkg={p} />)}</div>}
 
-      <section className="section-sub">
-        <h2>{isEn ? 'Browse by Borneo Destination' : 'Jelajahi Berdasarkan Destinasi'}</h2>
-        <ul className="chips">
-          {DESTINATIONS.map((d) => (
-            <li key={d.slug}>
-              <Link to={`/destinasi/${d.slug}`}>{isEn ? d.name_en : d.name}</Link>
-            </li>
-          ))}
-        </ul>
-      </section>
     </div>
   )
 }
